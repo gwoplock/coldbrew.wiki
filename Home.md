@@ -1,0 +1,2 @@
+Welcome to the coldbrew wiki!
+On here, when it's done, you should find everything you need to use and develop coldbrew. Currently, the plan is to support a pacmanish and a homebrewish command line syntax. We also plan on supporting homebrew build scripts although we will encourage the native script.
