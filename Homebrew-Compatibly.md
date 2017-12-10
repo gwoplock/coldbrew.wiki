@@ -1,5 +1,3 @@
-# Homebrew Compatibly
-
 We hope that coldbrew will be a complete replacement for homebrew but we will have compatibility with homebrew build scripts, repositories and keeping installs in sync. 
 
 ## Build scripts
