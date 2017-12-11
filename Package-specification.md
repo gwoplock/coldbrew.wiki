@@ -32,7 +32,7 @@ This is a gziped file containing information about the files to be installed. Ea
 
 #### Types and type fields
 
-All fields must appear in the order below and include be in the format ```<field name>: <field value>
+All fields must appear in the order below and include be in the format ```<field name>: <field value>```
 
 ##### Dir
 
