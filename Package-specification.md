@@ -1,3 +1,5 @@
+The package will be a tar.gz file organized in the following format. The default naming given by coldbrew is ```<formula name>-<formula version>.cbpkg.tar.bz```.
+
 ## Package Root
 The package root is also the root directory of the instalation device. Included in this are some special files that help coldbrew know what it is installing and where. These special files won't be placed in the filesystem and will be generated while the package is building.
 
