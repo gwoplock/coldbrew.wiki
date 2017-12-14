@@ -1,4 +1,4 @@
-The basic usage in this style is ```coldbrew <mode> [option[s]] [package[s]]```.
+The basic usage in this style is ```coldbrew [coldbrew options[s]] <mode> [mode option[s]] [package[s]]```.
 
 ## Modes
 
@@ -29,7 +29,9 @@ This mode will build a package but not install it. In this mode at least 1 packa
 ### check
 This mode will check that a build script or package is in the correct format. In this mode an option of either ```script``` or ```package``` and 1 package is required.
 
-## Options
+## mode Options
+all options should be ```--option``` on the command line. The format below is ```option: valid modes```. If a option that is invalid for the mode is supplied coldbrew will terminate and not complete the transaction.
+
 ### local: install, check, build
 * This option will install a local package or script. 
 * In place of a package name provide the path to the local file.
@@ -37,12 +39,42 @@ This mode will check that a build script or package is in the correct format. In
 ### no-deps: install, uninstall
 * This option causes coldbrew to not check for dependencies.
 
-### force: install, uninstall, upgrade, build
-* This has different meaning depending on the mode
+### force: install, upgrade, build
+* This has different meaning depending on the mode.
+* This option is very dangerous, use it sparingly.  
 * install, upgrade modes
-    * it will overwrite any file that needs to be.  
+    * coldbrew will overwrite any file that needs to be.  
 * build mode
     * coldbrew will overwrite the output file without prompting
-* uninstall mode
-    * 
+
+### needed: install, update
+* This will skip packages if they are already installed and up to date
+
+### cascade: remove
+* This will remove all packages that depend on the package being removed. 
+* Be careful with this. This can remove a lot of packages.
+* This option overrides the ```no-confirm``` coldbrew option due to the danger with this. 
+
+### no-save: remove, upgrade 
+* this will remove or overwrite protected config files.
+* normal behavior is they are kept or the upgraded file is saved as ```<filename>.cbnew```
+
+### recursive: remove
+* This will remove the dependencies of the package
+* rules for removal:
+    1. Not required by other packages
+    2. Not explicitly installed
+* To ignore rule 2 use the ```recursive-strong``` option
+
+### recursive-strong: remove
+* This will remove the dependencies of the package
+* ignores rule 2 of ```recursive``` option
+* rules for removal:
+    1. Not required by other packages
+* Be careful with this. This can remove a lot of packages.
+* This option overrides the ```no-confirm``` coldbrew option due to the danger with this. 
+
+### unneeded: remove
+* removes orphan packages, any package that was installed as a dependency but isn't required anymore
+
 TODO finish
