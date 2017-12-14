@@ -6,7 +6,7 @@ The basic usage in this style is ```coldbrew <mode> [option[s]] [package[s]]```.
 This mode is used to install a package. In this mode at least 1 package must be specified. 
 
 ### upgrade
-This mode will update specified packages. If not are provided all packages will be upgraded. packages installed from a local script or a local blob **WILL NOT** be updated
+This mode will update specified packages. If not are provided all packages will be upgraded. packages installed from a local script or a local blob **WILL NOT** be updated.
 
 ### update
 This mode will update coldbrew's repos. No package should be specified. 
@@ -30,6 +30,19 @@ This mode will build a package but not install it. In this mode at least 1 packa
 This mode will check that a build script or package is in the correct format. In this mode an option of either ```script``` or ```package``` and 1 package is required.
 
 ## Options
+### local: install, check, build
+* This option will install a local package or script. 
+* In place of a package name provide the path to the local file.
 
+### no-deps: install, uninstall
+* This option causes coldbrew to not check for dependencies.
 
+### force: install, uninstall, upgrade, build
+* This has different meaning depending on the mode
+* install, upgrade modes
+    * it will overwrite any file that needs to be.  
+* build mode
+    * coldbrew will overwrite the output file without prompting
+* uninstall mode
+    * 
 TODO finish
