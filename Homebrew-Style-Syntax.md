@@ -1,5 +1,34 @@
 The basic usage in this style is ```coldbrew [coldbrew options[s]] <mode> [mode option[s]] [package[s]]```.
 
+## coldbrew options
+All options should be ```--option``` on the command line.
+
+### color
+
+Sets the output to be colored. Default behavior on a TTY
+
+### no-color
+
+Sets the output to not be colored. Default behavior on a non-TTY
+
+### verbose
+
+prints extra information.
+
+### debug
+
+prints even more information. When reporting bugs include a log with this on.
+
+### no-confirm
+
+disables all confirmations, picks the default options.
+
+### confirm
+
+overrides ```no-confirm``` option.
+
+TODO finish
+
 ## Modes
 
 ### install
@@ -77,4 +106,8 @@ all options should be ```--option``` on the command line. The format below is ``
 ### unneeded: remove
 * removes orphan packages, any package that was installed as a dependency but isn't required anymore
 
-TODO finish
+### as-dep: install
+* Marks packages as installed as a dependency even though they weren't
+
+### as-expl: install
+* change a package from a dependency to explicitly installed
