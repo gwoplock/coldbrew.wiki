@@ -5,11 +5,11 @@ All options should be ```--option``` on the command line.
 
 ### color
 
-Sets the output to be colored. Default behavior on a TTY
+Sets the output to be colored. Default behavior on a TTY. If ```color``` and ```no-color``` are specified the last one provided will be used.
 
 ### no-color
 
-Sets the output to not be colored. Default behavior on a non-TTY
+Sets the output to not be colored. Default behavior on a non-TTY. If ```color``` and ```no-color``` are specified the last one provided will be used.
 
 ### verbose
 
