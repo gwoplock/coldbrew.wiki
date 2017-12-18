@@ -29,7 +29,7 @@ overrides ```no-confirm``` option.
 
 ### no-sync
 
-disables syncing with homebrew. see the [compatibility](homebrew-compatibility) page for a little more information.
+disables syncing with homebrew. see the [compatibly](Homebrew-Compatibly) page for a little more information.
 
 ## Modes
 
