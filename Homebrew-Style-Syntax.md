@@ -27,8 +27,6 @@ disables all confirmations, picks the default options.
 
 overrides ```no-confirm``` option.
 
-TODO finish
-
 ## Modes
 
 ### install
