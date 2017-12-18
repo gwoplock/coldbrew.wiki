@@ -60,6 +60,9 @@ This mode will build a package but not install it. In this mode at least 1 packa
 ### check
 This mode will check that a build script or package is in the correct format. In this mode an option of either ```script``` or ```package``` and 1 package is required.
 
+### help
+Displays help information. If no "package" is specified general help will be printed. For specific help specify mode in place of a package.
+
 ## mode Options
 all options should be ```--option``` on the command line. The format below is ```option: valid modes```. If a option that is invalid for the mode is supplied coldbrew will terminate and not complete the transaction.
 
