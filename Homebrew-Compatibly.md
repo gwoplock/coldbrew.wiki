@@ -10,8 +10,8 @@ Out of the box coldbrew will have the defualt homebrew repo installed. Other rep
 
 ## Install syncing
 
-When we install a package we will mark it as installed in homebrew. Homebrew may be able to update the package but more testing is requrired. This behavior can be disabled with the ```<coming soon>``` syntax for homebrew style and ```<coming soon>``` for pacman style
+When we install a package we will mark it as installed in homebrew. Homebrew may be able to update the package but more testing is requrired. This behavior can be disabled with the ```coldbrew --no-sync``` syntax for homebrew style and ```<coming soon>``` for pacman style
 
-If you run ```coldbrew <syntax coming>``` for homebrew syntax or ```coldbrew <syntax coming>``` for pacman syntax coldbrew will mark all packages installed with homebrew as installed. We hope to create a system that will allow coldbrew and homebrew to update these packages but that may not be possible.
+If you run ```coldbrew sync``` for homebrew syntax or ```coldbrew <syntax coming>``` for pacman syntax coldbrew will mark all packages installed with homebrew as installed. We hope to create a system that will allow coldbrew and homebrew to update these packages but that may not be possible.
 
 We encourage you to use either coldbrew or homebrew to manage packages and if one doesn't have the package use the other. This should alleviate any issues with updates. Eventually we hope that both will be corss compatible but this compatiblity may take a while.
