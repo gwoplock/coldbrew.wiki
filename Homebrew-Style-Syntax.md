@@ -80,7 +80,7 @@ all options should be ```--option``` on the command line. The format below is ``
 * build mode
     * coldbrew will overwrite the output file without prompting
 
-### needed: install, upgrade
+### needed: install
 * This will skip packages if they are already installed and up to date
 
 ### cascade: remove
