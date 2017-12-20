@@ -6,7 +6,7 @@ One of the first things we are working on is a compatibly layer so that homebrew
 
 ## Repos
 
-Out of the box coldbrew will have the defualt homebrew repo installed. Other repos can be installed manually. We will have a syntax for this soon.
+Out of the box coldbrew will have the default homebrew repo installed. Other repos can be installed manually. We will have a syntax for this soon.
 
 ## Install syncing
 
@@ -14,4 +14,4 @@ When we install a package we will mark it as installed in homebrew. Homebrew may
 
 If you run ```coldbrew sync``` for homebrew syntax or ```coldbrew <syntax coming>``` for pacman syntax coldbrew will mark all packages installed with homebrew as installed. We hope to create a system that will allow coldbrew and homebrew to update these packages but that may not be possible.
 
-We encourage you to use either coldbrew or homebrew to manage packages and if one doesn't have the package use the other. This should alleviate any issues with updates. Eventually we hope that both will be corss compatible but this compatiblity may take a while.
+We encourage you to use either coldbrew or homebrew to manage packages and if one doesn't have the package use the other. This should alleviate any issues with updates. Eventually we hope that both will be cross compatible but this compatiblity may take a while.
