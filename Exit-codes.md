@@ -8,7 +8,7 @@ Below is the list of exit codes, their meaning and where they're produced.
     * [produced in main.c on line 31 as of commit 6e5020cc3.](https://github.com/gwoplock/coldbrew/blob/6e5020cc3b695a1ca430094535d5667cb7688f4e/src/main.c#L31)
 
 2. unsupported mode
-    * this is produced when a made that should exist per the wiki is used but it hasn't been written yet.
+    * this is produced when a mode that should exist per the wiki is used but it hasn't been written yet.
     * by the time of the first release this exit code shouldn't happen
     * [produced in CommandLineParser.c on lines 31-88 as of commit 6e5020cc3](https://github.com/gwoplock/coldbrew/blob/6e5020cc3b695a1ca430094535d5667cb7688f4e/src/commandLine/CommandLineParser.c#L31-L88)
 
