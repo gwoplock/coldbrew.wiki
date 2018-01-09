@@ -43,12 +43,13 @@ NONE
 ##### File
 
 * MD5HASH
-        * This field contains the MD5 hash of the file
+    * This field contains the MD5 hash of the file
 * SIZE
-        * This field contains the size in bytes of the file
+    * This field contains the size in bytes of the file
 * MODE
-        * This field conatins the unix permission mask of the file
-        * The file will be owned by root
+    * This field conatins the unix permission mask of the file
+    * The file will be owned by root
+
 ##### Link
 
 * src
