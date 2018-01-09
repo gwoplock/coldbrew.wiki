@@ -30,11 +30,11 @@ This file will contain information about the package as a whole. If it is missin
 ### .FILEINFO file
 This is a gziped file containing information about the files to be installed. Each line will be formated:
 
-```.<absolute path>/<filename> type: <type> <type fields>```
+```.<absolute path>/<filename> type=<type> <type fields>```
 
 #### Types and type fields
 
-All fields must appear in the order below and include be in the format ```<field name>: <field value>```
+All fields must appear in the order below and include be in the format ```<field name>=<field value>```
 
 ##### Dir
 
