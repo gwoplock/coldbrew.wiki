@@ -7,4 +7,4 @@ credit:XKCD
 
 ---
 
-This Wiki is still in development, things will change.  
+This Wiki is still in development, things will change.  Most is probably wrong, very wrong
